@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Igreja Conexão Quitandinha">
+  <rect width="64" height="64" rx="14" fill="#05070c"/>
+  <path d="M16 45V19h7v10.2L33.1 19h8.6L30.4 30.3 43 45h-9L23 31.7V45h-7Z" fill="#fff"/>
+  <path d="M44 18h5v27h-5z" fill="#1588ff"/>
+  <circle cx="46.5" cy="14.5" r="4.5" fill="#30d5ff"/>
+</svg>
