@@ -18,6 +18,28 @@
   --font-main: "Inter", "Manrope", "Poppins", Arial, sans-serif;
 }
 
+.kaiquebazil {
+  font-size: 1em;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  line-height: 1;
+}
+.kaiquebazil img {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  flex: 0 0 auto;
+  margin: 0 3px;
+  vertical-align: middle;
+}
+.footer .kaiquebazil a {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+}
+
 body.light {
   color-scheme: light;
   --bg: #f7f9fc;
@@ -495,6 +517,49 @@ body.light .floating-panel {
   grid-template-columns: repeat(3, 1fr);
 }
 
+.connect-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.connect-card {
+  display: grid;
+  align-content: start;
+  min-height: 184px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(135deg, rgba(22, 135, 255, 0.12), transparent),
+    var(--surface);
+  transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.connect-card:hover,
+.connect-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: rgba(47, 216, 255, 0.42);
+  background: var(--surface-strong);
+}
+
+.connect-card span {
+  color: var(--cyan);
+  font-weight: 900;
+}
+
+.connect-card strong {
+  display: block;
+  margin: 14px 0 10px;
+  font-size: 1.12rem;
+  line-height: 1.2;
+}
+
+.connect-card small {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 .service-icon,
 .project-icon {
   display: grid;
@@ -762,6 +827,7 @@ body.light .floating-panel {
 
 .footer-bottom {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
@@ -901,6 +967,7 @@ body.light .floating-panel {
   .about-grid,
   .service-grid,
   .project-grid,
+  .connect-grid,
   .stats,
   .timeline,
   .advantages-grid,
@@ -949,6 +1016,7 @@ body.light .floating-panel {
   .about-grid,
   .service-grid,
   .project-grid,
+  .connect-grid,
   .stats,
   .timeline,
   .advantages-grid,
